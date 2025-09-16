@@ -1,8 +1,1 @@
-echo "*.class
-*.log
-.metadata
-.settings/
-.project
-.classpath
-target/
-.DS_Store" > .gitignore
+*.class
